@@ -1,4 +1,4 @@
-""" this project is about much money can a fraud model save? Put creditcard.csv in data/ and run this file."""
+""" this project is about much money can a fraud model save Put creditcard.csv in data/ and run this file."""
 import sys
 from pathlib import Path
 
